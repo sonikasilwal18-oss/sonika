@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Plazma - コンセントを探す人生は、もう終わり。</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .plazma-text {
+            background: linear-gradient(90deg, #007aff, #00c6ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cta-button {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 122, 255, 0.3);
+        }
+
+        .solar-bg {
+            background: radial-gradient(circle at center, #fff9c4 0%, #ffffff 70%);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tight">Apple <span class="plazma-text">Plazma</span></div>
+        <a href="#purchase" class="bg-black text-white px-5 py-2 rounded-full text-sm font-bold cta-button">購入する</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex flex-col justify-center items-center text-center px-6 pt-20">
+        <div class="max-w-4xl mx-auto" data-aos="fade-up">
+            <h1 class="text-4xl md:text-7xl font-bold mb-6 tracking-tighter leading-tight">
+                コンセントを探す人生は、<br class="hidden md:block">もう終わり。
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-600 mb-10 leading-relaxed">
+                Macの常識を破壊する、ソーラー駆動 ＆ 電波同期。<br>
+                次世代の「自由」を、あなたのポケットマネーで。
+            </p>
+            <div class="mb-12">
+                <span class="text-3xl md:text-5xl font-bold">￥50,000</span>
+                <span class="text-gray-500 line-through ml-3">￥198,000</span>
+            </div>
+            <a href="#purchase" class="bg-blue-600 text-white text-xl px-10 py-5 rounded-full font-bold cta-button inline-block">
+                今すぐ自由を手に入れる
+            </a>
+            <p class="mt-6 text-sm text-gray-500 italic">※限定3,000台 先行販売受付中</p>
+        </div>
+        <!--  -->
+        <div class="mt-16 w-full max-w-5xl mx-auto rounded-3xl shadow-2xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=1200" alt="Apple Plazma" class="w-full h-auto object-cover" onerror="this.src='https://via.placeholder.com/1200x600?text=Apple+Plazma+in+Nature'">
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-24 bg-gray-50 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">まだ、場所に縛られていますか？</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-white shadow-sm border border-gray-100">
+                    <i class="fa-solid fa-battery-empty text-red-500 text-4xl mb-4"></i>
+                    <p class="font-bold text-lg">コンセント席が<br>空いていない</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white shadow-sm border border-gray-100">
+                    <i class="fa-solid fa-wifi text-gray-400 text-4xl mb-4"></i>
+                    <p class="font-bold text-lg">Wi-Fi代が高すぎる、<br>設定が面倒</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-white shadow-sm border border-gray-100">
+                    <i class="fa-solid fa-money-bill-transfer text-blue-500 text-4xl mb-4"></i>
+                    <p class="font-bold text-lg">PCに20万円は<br>高すぎて買えない</p>
+                </div>
+            </div>
+            <p class="mt-12 text-xl text-gray-700 leading-relaxed font-bold">
+                やりたいことが「環境」と「お金」に<br class="md:hidden">制限されていませんか？
+            </p>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="py-24 px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">Apple <span class="plazma-text">Plazma</span> の革新</h2>
+                <p class="text-xl text-gray-600">あなたの常識を塗り替える3つのテクノロジー</p>
+            </div>
+
+            <!-- Solar -->
+            <div class="flex flex-col md:flex-row items-center mb-32 gap-12">
+                <div class="flex-1">
+                    <span class="text-blue-600 font-bold tracking-widest uppercase block mb-4">01. Solar Power</span>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">光がある場所、すべてが電源。</h3>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        背面に高効率ソーラーパネルを搭載。太陽光はもちろん、室内灯でも充電可能。重いアダプタを持ち歩くストレスから、あなたは永遠に解放されます。
+                    </p>
+                </div>
+                <div class="flex-1 solar-bg p-12 rounded-3xl">
+                     <img src="https://images.unsplash.com/photo-1509391366360-fe5bb584850a?auto=format&fit=crop&q=80&w=600" alt="Solar Energy" class="rounded-xl shadow-lg">
+                </div>
+            </div>
+
+            <!-- Radio -->
+            <div class="flex flex-col md:flex-row-reverse items-center mb-32 gap-12">
+                <div class="flex-1">
+                    <span class="text-blue-600 font-bold tracking-widest uppercase block mb-4">02. Radio Wave</span>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">Wi-Fiを探す時間は、もう不要。</h3>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        独自「電波通信」技術を内蔵。Wi-Fiもテザリングも不要。開いた瞬間、地球上のどこにいても瞬時にネットワークへ接続されます。
+                    </p>
+                </div>
+                <div class="flex-1 bg-blue-50 p-12 rounded-3xl">
+                     <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=600" alt="Global Network" class="rounded-xl shadow-lg">
+                </div>
+            </div>
+
+            <!-- Price -->
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1">
+                    <span class="text-blue-600 font-bold tracking-widest uppercase block mb-4">03. Ultra Low Price</span>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">夢を実現する、50,000円。</h3>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        機能をシンプルに研ぎ澄まし、製造工程をゼロから再設計。20代・30代の挑戦を応援するための、特別なプライスです。
+                    </p>
+                </div>
+                <div class="flex-1 bg-gray-900 p-12 rounded-3xl text-white text-center">
+                    <div class="text-6xl font-bold mb-4">￥50,000</div>
+                    <p class="opacity-70 italic text-xl">Tax Included</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voices -->
+    <section class="py-24 bg-blue-600 text-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-bold mb-16 text-center italic">"Free yourself from the wire."</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-3xl text-gray-800">
+                    <p class="mb-6 leading-relaxed italic">「電源カフェ難民から卒業しました！天気のいい日は公園のベンチが僕のオフィスです。浮いたお金で自己投資ができました！」</p>
+                    <p class="font-bold">— 25歳 / フリーランス</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl text-gray-800">
+                    <p class="mb-6 leading-relaxed italic">「Wi-Fi契約がいらないなんて。開いてすぐに繋がる感動。動画編集もサクサク動くし、コスパ最強すぎて友達にも勧めてます。」</p>
+                    <p class="font-bold">— 22歳 / 学生</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl text-gray-800">
+                    <p class="mb-6 leading-relaxed italic">「コード類が一切消えてデスクがスッキリ。PC一台だけ持って旅に出るような感覚が最高。迷う理由がありませんでした。」</p>
+                    <p class="font-bold">— 30歳 / クリエイター</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing / Purchase -->
+    <section id="purchase" class="py-32 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-6xl font-bold mb-8 italic">さあ、コンセントから自由になろう。</h2>
+            <div class="bg-gray-50 p-10 md:p-16 rounded-3xl mb-12 border-4 border-dashed border-gray-200">
+                <p class="text-red-600 font-bold mb-4">【警告】在庫には限りがあります</p>
+                <p class="text-gray-600 mb-8 leading-relaxed">
+                    希少なソーラーパーツ使用のため、今回の先行販売は<span class="text-black font-bold">限定3,000台</span>のみ。完売後の次期入荷は半年後となります。
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+                    <div class="text-left bg-white p-6 rounded-2xl shadow-sm w-full md:w-auto">
+                        <p class="text-sm text-gray-500">一括払い</p>
+                        <p class="text-3xl font-bold">￥50,000 <span class="text-sm">(税込)</span></p>
+                    </div>
+                    <div class="text-left bg-white p-6 rounded-2xl shadow-sm w-full md:w-auto">
+                        <p class="text-sm text-gray-500">24回分割</p>
+                        <p class="text-3xl font-bold">￥2,083 <span class="text-sm">/月</span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <button onclick="alert('注文を承りました（デモ）')" class="bg-black text-white text-2xl px-12 py-6 rounded-full font-bold cta-button mb-8 w-full md:w-auto">
+                Apple Plazma を今すぐ手に入れる
+            </button>
+            
+            <div class="flex justify-center gap-8 text-sm text-gray-500">
+                <span><i class="fa-solid fa-truck-fast mr-2"></i>最短3日でお届け</span>
+                <span><i class="fa-solid fa-shield-halved mr-2"></i>1年間無償保証</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-100 text-center text-gray-400 text-sm">
+        <p>&copy; 2024 Apple Plazma Project. All rights reserved.</p>
+        <p class="mt-2 text-xs">※本製品はデモンストレーション用のコンセプトモデルです。</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
